@@ -91,6 +91,7 @@ PRIVATE LABS:
 
 1. [Mind Traps Quiz](https://ordinarymantrying.com/tools/mind-traps.html) - Scenario-based quiz measuring whether you can *apply* cognitive biases in real decisions (not just recognize them). 8,000+ participants; 72% miss Confirmation Bias despite knowing the definition. [GitHub](https://github.com/daligao/psychology-laws-awesome)
 2. [Working Memory Test](https://ordinarymantrying.com/tools/digit-memory-test/) - Dual-task working memory challenge: memorize digit strings while reading a quote. Benchmarked against WAIS-IV norms. Open source. [GitHub](https://github.com/daligao/working-memory-test)
+3. [Health Vietnam Mental Health & Sleep Screeners](https://github.com/healthvietnam/healthvietnam.com/blob/main/HEALTH-CALCULATORS.md) - Free, browser-private validated psychological and behavioral screeners (PHQ-9 depression, GAD-7 anxiety, MDQ bipolar, AUDIT-C, FTND, PQ-B, Rosenberg Self-Esteem Scale) and sleep-cycle tools across 15 languages (CC-BY-4.0), alongside an open Remote MCP server and 5 `SKILL.md` skills. [GitHub](https://github.com/healthvietnam/healthvietnam.com)
 
 # Global Projects and Funding Organisations
 
