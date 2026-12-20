@@ -91,6 +91,7 @@ PRIVATE LABS:
 
 1. [Mind Traps Quiz](https://ordinarymantrying.com/tools/mind-traps.html) - Scenario-based quiz measuring whether you can *apply* cognitive biases in real decisions (not just recognize them). 8,000+ participants; 72% miss Confirmation Bias despite knowing the definition. [GitHub](https://github.com/daligao/psychology-laws-awesome)
 2. [Working Memory Test](https://ordinarymantrying.com/tools/digit-memory-test/) - Dual-task working memory challenge: memorize digit strings while reading a quote. Benchmarked against WAIS-IV norms. Open source. [GitHub](https://github.com/daligao/working-memory-test)
+3. [DOPSYCHO Free Cognitive Demos & Timing Benchmark](https://www.dopsycho.com/tools) - Zero-login browser implementations of Stroop, Simple Reaction Time, and 2-Back (d') tasks with trial-level CSV export, statistical power and Cronbach's alpha calculators, plus a 1,200-trial Chromium timing benchmark dataset. MIT-licensed offline tasks on [GitHub](https://github.com/max7107118046-web/open-psychology-paradigms)
 
 # Global Projects and Funding Organisations
 
