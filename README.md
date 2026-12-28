@@ -67,6 +67,8 @@ CASE STUDY:
 1. [Neuroecology](https://neuroecology.wordpress.com/) by Adam J. Calhoun 
 2. [Simulation Neuroscience](https://www.edx.org/course/simulation-neuroscience-epflx-simneurox)
 3. [Advancing AI through Cognitive Sciences](https://brendenlake.github.io/AAI-site/)
+4. [Computational Cognitive Science](https://modelsofmind.com/teaching/computational-cognitive-science/) - Free course with notebooks where AI models, the human brain and psychology meet (in progress)
+5. [Models of Mind](https://modelsofmind.com/) by Eva Koroleva, a blog on machine learning, LLMs and the mind
 
 # Become a Professional Researcher in the Subject 
 
